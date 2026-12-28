@@ -126,6 +126,7 @@ Generate songs locally and split them into stems.
 - [ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) ![](https://shvyac.github.io/b/ACE-Music/ACE-Step-1.5.svg) - Local music generation on Mac, AMD, Intel and CUDA devices.
 - [YuE](https://github.com/multimodal-art-projection/YuE) ![](https://shvyac.github.io/b/multimodal-art-projection/YuE.svg) - YuE2: song generation, zero-shot covers and music editing.
 - [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) ![](https://shvyac.github.io/b/ACE-Music/ACE-Music-V1-Flash.svg) - Fast text-to-song model for MLX, PyTorch/vLLM and C++.
+- [MiniMax-Music3](https://github.com/MiniMax-AI/MiniMax-Music3) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/MiniMax-AI/MiniMax-Music3.svg) - Official repository of the MiniMax Music 3 song generation model.
 - [heartlib](https://github.com/HeartMuLa/heartlib) ![](https://shvyac.github.io/b/HeartMuLa/heartlib.svg) - Music foundation models: songs, covers, codec and transcription.
 - [YuE2-Studio](https://github.com/timoncool/YuE2-Studio) ![](https://shvyac.github.io/b/timoncool/YuE2-Studio.svg) - Windows app for YuE2 with an editable score.
 - [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) ![](https://shvyac.github.io/b/nomadkaraoke/python-audio-separator.svg) - Stem separation from the command line or Python.

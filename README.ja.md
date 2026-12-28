@@ -126,6 +126,7 @@ AI 画像・動画ツールに渡すポーズ・衣装・顔の参考画像。**
 - [ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) ![](https://shvyac.github.io/b/ACE-Music/ACE-Step-1.5.svg) - Mac・AMD・Intel・CUDA で動くローカル音楽生成。
 - [YuE](https://github.com/multimodal-art-projection/YuE) ![](https://shvyac.github.io/b/multimodal-art-projection/YuE.svg) - YuE2。楽曲生成・ゼロショットのカバー・楽曲編集。
 - [ACE-Music-V1-Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) ![](https://shvyac.github.io/b/ACE-Music/ACE-Music-V1-Flash.svg) - MLX・PyTorch/vLLM・C++ 対応の高速な楽曲生成モデル。
+- [MiniMax-Music3](https://github.com/MiniMax-AI/MiniMax-Music3) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/MiniMax-AI/MiniMax-Music3.svg) - 楽曲生成モデル MiniMax Music 3 の公式リポジトリ。
 - [heartlib](https://github.com/HeartMuLa/heartlib) ![](https://shvyac.github.io/b/HeartMuLa/heartlib.svg) - 音楽基盤モデル(楽曲生成・カバー・コーデック・書き起こし)。
 - [YuE2-Studio](https://github.com/timoncool/YuE2-Studio) ![](https://shvyac.github.io/b/timoncool/YuE2-Studio.svg) - 楽譜を編集できる YuE2 の Windows アプリ。
 - [python-audio-separator](https://github.com/nomadkaraoke/python-audio-separator) ![](https://shvyac.github.io/b/nomadkaraoke/python-audio-separator.svg) - コマンドラインや Python で使う音源分離ツール。
